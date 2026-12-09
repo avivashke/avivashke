@@ -23,7 +23,7 @@ I build the operating system a B2B company runs on: product specs, the engineeri
 
 | Repo | What it is |
 | --- | --- |
-| [claimai-control-center-demo](https://github.com/avivashke/claimai-control-center-demo) | Public demo of **ClaimAI Control Center**, my own build: B2B CRM, product Kanban, RBAC and AI Table Studio. Synthetic data only. |
+| [claimai-control-center-demo](https://github.com/avivashke/claimai-control-center-demo) | Public demo of **ClaimAI Control Center**, my own build: B2B CRM, product Kanban, RBAC, AI Table Studio, Google Calendar and Gmail sync, one-click WhatsApp, automatic meeting booking and daily and weekly manager report emails. Synthetic data only. |
 | [cite-signal](https://github.com/avivashke/cite-signal) | CiteSignal. SaaS that audits how AI answer engines see a brand, with paid plans and multi-currency checkout. |
 | [alta-capital](https://github.com/avivashke/alta-capital) | Quantitative research and walk-forward backtesting platform on Cloudflare Workers, D1 and Workers AI. |
 
