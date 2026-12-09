@@ -1,4 +1,4 @@
-# Aviv Ashkenazi — Product Operations & Growth Lead
+# Aviv Ashkenazi - Product Operations & Growth Lead
 
 I build the operating system a B2B company runs on: product specs, the engineering agenda, the full client lifecycle, and the internal tools the team uses every day. I then connect product delivery to revenue.
 
