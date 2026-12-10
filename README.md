@@ -19,11 +19,23 @@ I build the operating system a B2B company runs on: product specs, the engineeri
 - **Internal systems.** I build the CRM and product management tools the team works in every day: RBAC portals, pipeline, SLAs, release tracking.
 - **Technical depth.** I read code and production logs, write SQL, and work with API and webhook integrations. I ship React and TypeScript tools end to end.
 
+## Featured projects
+
+**[ClaimAI Control Center - live demo](https://claimai-demo.avivashke95.workers.dev)** · [code](https://github.com/avivashke/claimai-control-center-demo)
+B2B CRM and product operations system I built from zero for my employer: pipeline, 360° client drawer, product Kanban, RBAC portals, AI Table Studio, Google Calendar and Gmail integrations, one-click WhatsApp. Synthetic data only.
+
+**[CiteSignal](https://cite-signal.com)** · [code](https://github.com/avivashke/cite-signal)
+SaaS that audits how AI answer engines see a brand. It runs free and paid plans, multi-currency checkout with PayPal Orders v2, and a workers pipeline for crawl, audit and PDF report.
+
+**[Alta Capital](https://alta-capital.pages.dev)** · [code](https://github.com/avivashke/alta-capital)
+Quantitative research and walk-forward backtesting platform on Cloudflare Workers, D1 and Workers AI. It tests a strategy on past data before anyone risks money on it.
+
+
 ## Pinned work
 
 | Repo | What it is |
 | --- | --- |
-| [claimai-control-center-demo](https://github.com/avivashke/claimai-control-center-demo) | Public demo of **ClaimAI Control Center**, my own build: B2B CRM, product Kanban, RBAC, AI Table Studio, Google Calendar and Gmail sync, one-click WhatsApp, automatic meeting booking and daily and weekly manager report emails. Synthetic data only. |
+| [claimai-control-center-demo](https://github.com/avivashke/claimai-control-center-demo) | Public demo of **ClaimAI Control Center**, my own build: B2B CRM, product Kanban, RBAC, AI Table Studio, Google Calendar and Gmail integrations, one-click WhatsApp and a daily manager report at 17:00. Synthetic data only. |
 | [cite-signal](https://github.com/avivashke/cite-signal) | CiteSignal. SaaS that audits how AI answer engines see a brand, with paid plans and multi-currency checkout. |
 | [alta-capital](https://github.com/avivashke/alta-capital) | Quantitative research and walk-forward backtesting platform on Cloudflare Workers, D1 and Workers AI. |
 
